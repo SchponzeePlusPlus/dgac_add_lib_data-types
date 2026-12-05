@@ -1,0 +1,62 @@
+@startuml
+
+scale 800 width
+scale 800 height
+
+skinparam wrapWidth 500
+
+skinparam DefaultFontSize 10
+
+skinparam classFontSize 10
+skinparam actorFontSize 12
+skinparam noteFontSize 9
+
+skinparam nodesep 100
+skinparam ranksep 50
+
+Title Data Types, General : Class Diagram
+
+header
+<font color=red>Warning:</font>
+Do not use in production.
+endheader
+
+enum enm_stateTyp {
+	ERROR = -2
+	UNASSIGND = -1
+	'	Very specific, difficult to categorise
+	INIT = 0
+	STARTUP = 1
+	JUNCTN = 2
+	UNIQUE = 3
+	ENTRY = 4
+	DURNG = 5
+	EXIT = 6
+}
+
+Enumeration States
+
+- UNASSIGNED
+- UNKNOWN
+- NULL
+- UNCATEGORISED (?) (BLANK)
+- MULTI-CATEGORY
+- ALL CATEGORIES
+- NOT AVAILABLE
+- NOT APPLICABLE
+- ERROR
+- TEST
+- MAX
+- INFINITY
+- EPSILOM
+- NEGATIVE EPSILOM
+- NEGATIVE INFINITY
+- MIN
+
+- Misc and Other (?)
+- DEFAULT
+
+
+center footer Render Generated on %date("yyyy-MM-dd HH:mm:ss")
+
+@enduml
